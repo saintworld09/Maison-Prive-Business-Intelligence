@@ -1,0 +1,12 @@
+
+pandas
+numpy
+sqlalchemy
+psycopg[binary]
+python-dotenv
+fastapi
+uvicorn[standard]
+pydantic
+openpyxl
+pytest
+httpx

@@ -1,0 +1,33 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Power BI files
+*.pbix
+*.pbit
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Database backups
+*.backup
+*.dump
+
+# Jupyter
+.ipynb_checkpoints/

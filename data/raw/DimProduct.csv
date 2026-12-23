@@ -1,0 +1,101 @@
+﻿ProductID,ProductName,BrandID,SKU,Category,Subcategory,UnitSellingPrice,UnitCost,ProductLaunchDate,ProductStatus
+PRD001,Dior Sneakers 01,BR001,MP-001-001,Shoes,Sneakers,1150000,818000,8/19/2025,Active
+PRD002,Dior Eau de Parfum 02,BR001,MP-001-002,Fragrances,Eau de Parfum,102000,72000,2/26/2024,Active
+PRD003,Dior Sandals 03,BR001,MP-001-003,Shoes,Sandals,910000,642000,1/23/2025,Active
+PRD004,Dior Sunglasses 04,BR001,MP-001-004,Accessories,Sunglasses,185000,140000,7/3/2024,Active
+PRD005,Dior Sunglasses 05,BR001,MP-001-005,Accessories,Sunglasses,395000,275000,10/31/2024,Active
+PRD006,Dior Sneakers 06,BR001,MP-001-006,Shoes,Sneakers,839000,601000,5/14/2025,Active
+PRD007,Dior Belt 07,BR001,MP-001-007,Accessories,Belt,1523000,1035000,12/2/2024,Active
+PRD008,Dior Shoulder Bag 08,BR001,MP-001-008,Handbags,Shoulder Bag,5092000,3396000,6/19/2024,Active
+PRD009,Dior Loafers 09,BR001,MP-001-009,Shoes,Loafers,2369000,1844000,6/2/2025,Active
+PRD010,Dior Sandals 10,BR001,MP-001-010,Shoes,Sandals,1214000,852000,3/9/2025,Active
+PRD011,Dior Sneakers 11,BR001,MP-001-011,Shoes,Sneakers,1356000,1033000,9/19/2024,Active
+PRD012,Dior Knitwear 12,BR001,MP-001-012,Clothing,Knitwear,3278000,2285000,1/24/2025,Active
+PRD013,Dior Scarf 13,BR001,MP-001-013,Accessories,Scarf,390000,291000,7/8/2025,Active
+PRD014,Dior Knitwear 14,BR001,MP-001-014,Clothing,Knitwear,834000,590000,8/23/2025,Active
+PRD015,Dior Scarf 15,BR001,MP-001-015,Accessories,Scarf,173000,128000,4/10/2025,Active
+PRD016,Dior Travel Spray 16,BR001,MP-001-016,Fragrances,Travel Spray,590000,451000,8/27/2025,Active
+PRD017,Dior Heels 17,BR001,MP-001-017,Shoes,Heels,1859000,1476000,6/3/2024,Active
+PRD018,Dior Heels 18,BR001,MP-001-018,Shoes,Heels,1409000,1085000,4/26/2025,Active
+PRD019,Dior Sunglasses 19,BR001,MP-001-019,Accessories,Sunglasses,176000,135000,3/27/2024,Active
+PRD020,Dior Shirt 20,BR001,MP-001-020,Clothing,Shirt,587000,471000,2/16/2024,Active
+PRD021,Gucci Heels 01,BR002,MP-002-001,Shoes,Heels,769000,509000,5/10/2025,Active
+PRD022,Gucci Shirt 02,BR002,MP-002-002,Clothing,Shirt,1368000,945000,12/31/2024,Active
+PRD023,Gucci Trousers 03,BR002,MP-002-003,Clothing,Trousers,879000,557000,10/12/2024,Active
+PRD024,Gucci Shoulder Bag 04,BR002,MP-002-004,Handbags,Shoulder Bag,2622000,1659000,8/15/2024,Active
+PRD025,Gucci Dress 05,BR002,MP-002-005,Clothing,Dress,1611000,1026000,10/5/2024,Active
+PRD026,Gucci Loafers 06,BR002,MP-002-006,Shoes,Loafers,383000,250000,9/27/2025,Active
+PRD027,Gucci Clutch 07,BR002,MP-002-007,Handbags,Clutch,582000,407000,3/1/2024,Active
+PRD028,Gucci Body Fragrance 08,BR002,MP-002-008,Fragrances,Body Fragrance,221000,151000,10/31/2025,Active
+PRD029,Gucci Trousers 09,BR002,MP-002-009,Clothing,Trousers,516000,361000,12/19/2024,Active
+PRD030,Gucci Top Handle Bag 10,BR002,MP-002-010,Handbags,Top Handle Bag,1090000,730000,11/28/2024,Active
+PRD031,Gucci Trousers 11,BR002,MP-002-011,Clothing,Trousers,2201000,1563000,5/6/2024,Active
+PRD032,Gucci Sunglasses 12,BR002,MP-002-012,Accessories,Sunglasses,267000,171000,5/26/2024,Active
+PRD033,Gucci Eau de Parfum 13,BR002,MP-002-013,Fragrances,Eau de Parfum,305000,224000,5/7/2025,Active
+PRD034,Gucci Boots 14,BR002,MP-002-014,Shoes,Boots,1913000,1197000,12/10/2024,Active
+PRD035,Gucci Eau de Parfum 15,BR002,MP-002-015,Fragrances,Eau de Parfum,166000,106000,10/16/2025,Active
+PRD036,Gucci Sneakers 16,BR002,MP-002-016,Shoes,Sneakers,847000,539000,6/23/2025,Active
+PRD037,Gucci Boots 17,BR002,MP-002-017,Shoes,Boots,1077000,643000,5/17/2025,Active
+PRD038,Gucci Shoulder Bag 18,BR002,MP-002-018,Handbags,Shoulder Bag,2085000,1414000,9/10/2024,Active
+PRD039,Gucci Body Fragrance 19,BR002,MP-002-019,Fragrances,Body Fragrance,89000,56000,3/21/2024,Discontinued
+PRD040,Gucci Loafers 20,BR002,MP-002-020,Shoes,Loafers,2366000,1643000,2/6/2025,Active
+PRD041,Prada Scarf 01,BR003,MP-003-001,Accessories,Scarf,117000,68000,1/24/2025,Active
+PRD042,Prada Clutch 02,BR003,MP-003-002,Handbags,Clutch,3489000,1884000,10/14/2024,Active
+PRD043,Prada Perfume Set 03,BR003,MP-003-003,Fragrances,Perfume Set,783000,499000,1/16/2024,Active
+PRD044,Prada Knitwear 04,BR003,MP-003-004,Clothing,Knitwear,520000,261000,7/15/2024,Active
+PRD045,Prada Shirt 05,BR003,MP-003-005,Clothing,Shirt,787000,369000,11/3/2025,Active
+PRD046,Prada Travel Spray 06,BR003,MP-003-006,Fragrances,Travel Spray,277000,174000,7/28/2025,Active
+PRD047,Prada Crossbody Bag 07,BR003,MP-003-007,Handbags,Crossbody Bag,3146000,1731000,6/4/2024,Active
+PRD048,Prada Scarf 08,BR003,MP-003-008,Accessories,Scarf,603000,395000,8/12/2024,Active
+PRD049,Prada Wallet 09,BR003,MP-003-009,Accessories,Wallet,247000,161000,6/19/2025,Active
+PRD050,Prada Clutch 10,BR003,MP-003-010,Handbags,Clutch,1019000,541000,6/6/2024,Active
+PRD051,Prada Crossbody Bag 11,BR003,MP-003-011,Handbags,Crossbody Bag,918000,621000,10/21/2025,Active
+PRD052,Prada Body Fragrance 12,BR003,MP-003-012,Fragrances,Body Fragrance,157000,101000,11/13/2024,Active
+PRD053,Prada Sandals 13,BR003,MP-003-013,Shoes,Sandals,574000,332000,8/4/2024,Active
+PRD054,Prada Shoulder Bag 14,BR003,MP-003-014,Handbags,Shoulder Bag,2267000,1199000,3/7/2025,Active
+PRD055,Prada Clutch 15,BR003,MP-003-015,Handbags,Clutch,4150000,2697000,9/16/2024,Active
+PRD056,Prada Dress 16,BR003,MP-003-016,Clothing,Dress,1606000,911000,10/15/2025,Active
+PRD057,Prada Tote Bag 17,BR003,MP-003-017,Handbags,Tote Bag,577000,366000,3/24/2024,Active
+PRD058,Prada Belt 18,BR003,MP-003-018,Accessories,Belt,118000,65000,6/24/2025,Active
+PRD059,Prada Boots 19,BR003,MP-003-019,Shoes,Boots,2175000,1318000,9/10/2025,Active
+PRD060,Prada Shirt 20,BR003,MP-003-020,Clothing,Shirt,1890000,1035000,7/25/2024,Active
+PRD061,Chanel Loafers 01,BR004,MP-004-001,Shoes,Loafers,954000,508000,4/1/2024,Active
+PRD062,Chanel Tote Bag 02,BR004,MP-004-002,Handbags,Tote Bag,685000,341000,5/7/2024,Active
+PRD063,Chanel Heels 03,BR004,MP-004-003,Shoes,Heels,695000,357000,1/5/2025,Active
+PRD064,Chanel Top Handle Bag 04,BR004,MP-004-004,Handbags,Top Handle Bag,2011000,1102000,11/21/2025,Active
+PRD065,Chanel Top Handle Bag 05,BR004,MP-004-005,Handbags,Top Handle Bag,3792000,2025000,4/27/2024,Active
+PRD066,Chanel Sandals 06,BR004,MP-004-006,Shoes,Sandals,3051000,1562000,4/29/2025,Active
+PRD067,Chanel Shirt 07,BR004,MP-004-007,Clothing,Shirt,4208000,2078000,10/25/2025,Active
+PRD068,Chanel Sunglasses 08,BR004,MP-004-008,Accessories,Sunglasses,255000,128000,2/15/2025,Active
+PRD069,Chanel Clutch 09,BR004,MP-004-009,Handbags,Clutch,3039000,1256000,5/16/2024,Active
+PRD070,Chanel Tote Bag 10,BR004,MP-004-010,Handbags,Tote Bag,1270000,654000,3/26/2025,Active
+PRD071,Chanel Jacket 11,BR004,MP-004-011,Clothing,Jacket,868000,416000,1/12/2024,Active
+PRD072,Chanel Tote Bag 12,BR004,MP-004-012,Handbags,Tote Bag,4669000,2373000,5/12/2024,Active
+PRD073,Chanel Dress 13,BR004,MP-004-013,Clothing,Dress,2430000,1219000,5/30/2024,Active
+PRD074,Chanel Belt 14,BR004,MP-004-014,Accessories,Belt,317000,146000,7/29/2025,Active
+PRD075,Chanel Perfume Set 15,BR004,MP-004-015,Fragrances,Perfume Set,261000,120000,9/3/2024,Active
+PRD076,Chanel Perfume Set 16,BR004,MP-004-016,Fragrances,Perfume Set,750000,363000,2/18/2025,Active
+PRD077,Chanel Shirt 17,BR004,MP-004-017,Clothing,Shirt,701000,284000,10/3/2025,Active
+PRD078,Chanel Top Handle Bag 18,BR004,MP-004-018,Handbags,Top Handle Bag,671000,347000,2/8/2024,Active
+PRD079,Chanel Sandals 19,BR004,MP-004-019,Shoes,Sandals,1144000,578000,5/22/2025,Active
+PRD080,Chanel Body Fragrance 20,BR004,MP-004-020,Fragrances,Body Fragrance,191000,87000,11/18/2024,Active
+PRD081,Saint Laurent Sneakers 01,BR005,MP-005-001,Shoes,Sneakers,1968000,1380000,6/21/2025,Active
+PRD082,Saint Laurent Gift Set 02,BR005,MP-005-002,Fragrances,Gift Set,129000,98000,6/7/2025,Active
+PRD083,Saint Laurent Knitwear 03,BR005,MP-005-003,Clothing,Knitwear,956000,647000,9/9/2025,Active
+PRD084,Saint Laurent Tote Bag 04,BR005,MP-005-004,Handbags,Tote Bag,2049000,1486000,6/18/2025,Discontinued
+PRD085,Saint Laurent Travel Spray 05,BR005,MP-005-005,Fragrances,Travel Spray,849000,587000,8/1/2024,Active
+PRD086,Saint Laurent Wallet 06,BR005,MP-005-006,Accessories,Wallet,165000,110000,7/15/2024,Active
+PRD087,Saint Laurent Belt 07,BR005,MP-005-007,Accessories,Belt,490000,308000,8/21/2025,Active
+PRD088,Saint Laurent Knitwear 08,BR005,MP-005-008,Clothing,Knitwear,459000,363000,3/31/2024,Active
+PRD089,Saint Laurent Wallet 09,BR005,MP-005-009,Accessories,Wallet,1162000,864000,11/13/2024,Active
+PRD090,Saint Laurent Perfume Set 10,BR005,MP-005-010,Fragrances,Perfume Set,144000,93000,4/13/2024,Active
+PRD091,Saint Laurent Tote Bag 11,BR005,MP-005-011,Handbags,Tote Bag,719000,479000,11/9/2024,Active
+PRD092,Saint Laurent Wallet 12,BR005,MP-005-012,Accessories,Wallet,1494000,1049000,11/9/2025,Active
+PRD093,Saint Laurent Heels 13,BR005,MP-005-013,Shoes,Heels,436000,310000,9/11/2024,Active
+PRD094,Saint Laurent Heels 14,BR005,MP-005-014,Shoes,Heels,288000,206000,8/17/2024,Active
+PRD095,Saint Laurent Crossbody Bag 15,BR005,MP-005-015,Handbags,Crossbody Bag,3216000,2263000,1/21/2024,Discontinued
+PRD096,Saint Laurent Scarf 16,BR005,MP-005-016,Accessories,Scarf,571000,424000,9/17/2025,Active
+PRD097,Saint Laurent Gift Set 17,BR005,MP-005-017,Fragrances,Gift Set,156000,109000,11/6/2024,Active
+PRD098,Saint Laurent Wallet 18,BR005,MP-005-018,Accessories,Wallet,197000,132000,5/6/2025,Active
+PRD099,Saint Laurent Clutch 19,BR005,MP-005-019,Handbags,Clutch,680000,417000,2/11/2025,Active
+PRD100,Saint Laurent Gift Set 20,BR005,MP-005-020,Fragrances,Gift Set,126000,101000,3/28/2024,Active
